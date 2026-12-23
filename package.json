@@ -15,12 +15,12 @@
   "author": "Anton Babenko <anton@antonbabenko.com>",
   "license": "MIT",
   "devDependencies": {
-    "serverless-domain-manager": "^2.6.5",
+    "serverless-domain-manager": "^11.0.2",
     "serverless-plugin-tracing": "^2.0.0"
   },
   "dependencies": {
     "opencollective-postinstall": "^2.0.2",
-    "serverless": "^1.40.0",
+    "serverless": "^4.50.0",
     "serverless-python-requirements": "^4.2.5"
   },
   "collective": {
